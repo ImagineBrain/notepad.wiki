@@ -3,6 +3,11 @@
 javascript:AddToWishlist($appid, 'add_to_wishlist_area', 'add_to_wishlist_area_success', 'add_to_wishlist_area_fail', '1_5_9__407' );
 ```
 
+# Remove game to wishlist!
+```javascript
+$J.ajax({     type: "POST",     url: g_strWishlistBaseURL + 'remove/',     data: {'appid':$appid, sessionid: g_sessionID} });
+```
+
 # Automatically browse the explore queue
 ```javascript
 (function _exec(){
